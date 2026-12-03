@@ -1,76 +1,51 @@
+# Kaustav Basu
 
-<br />
+**Building open-source RAG & local-LLM tools in Python**  
+Data Science & AI Educator (Ex-Assistant Professor & Senior SME)  
+M.Sc. Computer Science (Distinction) • GATE Qualified
 
-## // ACTIVE_BUILDS
+I architect deterministic, resource-efficient AI and agentic systems that bridge fragile LLM prototypes and zero-trust production. My work focuses on strict determinism, bounded execution, and practical deployment on constrained hardware (8GB–24GB RAM envelopes).
 
-### 🔴 [ATISA: Resistance Pinboard](https://github.com/commandantekaustav/resistance-pinboard)
-**Status:** `// IN_PROGRESS` | **Stack:** Python • LangGraph • Cryptographic Routing
+## What I do
+- **Deterministic Agentic State Machines:** multi-agent workflows (LangGraph, Python) with HybridBrain routing (8B models for extraction/state compression; 70B models for deep statutory reasoning).
+- **Cognitive & Adversarial Gatekeeping:** replace open-ended prompt loops with adversarial actor-critic topologies and deterministic TDD execution gates to stop hallucination cascades before output emission.
+- **Zero-Trust CRAG & Cryptographic Flywheels:** corrective RAG pipelines (FAISS, Pinecone) with automated regex/NER PII sanitization and symmetric payload encryption (Fernet) before vector ingestion.
+- **Low-Footprint Local Orchestration:** sandboxed local inference and code-verification engines on Ollama with quantization tuning, subprocess isolation, and automated memory/VRAM teardown.
+- **Data & ML Engineering:** automated Python/SQL preprocessing pipelines that cut model preparation latency by up to 20× (95% reduction).
 
-Live resistance network mapping with deterministic agent orchestration. Features sandboxed execution environments and adversarial validation loops. Currently implementing the HybridBrain routing topology for edge deployment.
+## Flagship open-source systems
+- **Clause-n-Effect** — Indian statutory compliance auditor built on LangGraph state machines, Hybrid 8B/70B routing, CRAG web fallbacks, 8B Adversarial Judge loops, and Fernet-encrypted Pinecone storage.  
+  Repo: https://github.com/commandantekaustav/Clause-n-Effect
+- **L.Y.A.A.D.** — deterministic, sandboxed TDD orchestration and cognitive routing engine for Ollama-based local LLMs, enforcing schema validation and 8GB–24GB RAM operational stability.  
+  Repo: https://github.com/commandantekaustav/LYAAD
 
-### ⚙️ [Clause-n-Effect](https://github.com/commandantekaustav/Clause-n-Effect)
-**Status:** `// STABLE` | **Stack:** LangGraph • CRAG • Fernet • Pinecone
+## Core stack
+Python • SQL • LangGraph & LangChain • CRAG (FAISS, Pinecone) • Local LLMs (Ollama, Llama-3, Qwen) • Cryptography (Fernet) • FastAPI • Streamlit • Linux
 
-Indian statutory compliance auditor. 8B/70B hybrid routing with encrypted vector storage. Handles PII sanitization via automated NER pipelines before cryptographic ingestion.
+## Experience highlights
+- Senior Subject Matter Expert (Data Science) @ FACE Prep (Feb 2025–Aug 2026): curriculum design, technical audits, and cost optimization for program labs.
+- Assistant Professor @ Woxsen University (Mar 2024–Sep 2024): taught core CSE and AI/ML, mentored projects, led in-house development, and served as a jury member.
+- Machine Learning Engineer @ EEGRAB (Sep 2023–Mar 2024): CV/NLP data preparation, automation (10–100× speedups), data modeling, and client-facing project pitching.
+- Coding Educator (UK Team) @ BrightChamps (Mar 2022–Aug 2022): K1–K12 programming education and curriculum-aligned projects.
 
-### 🧠 [L.Y.A.A.D.](https://github.com/commandantekaustav/LYAAD)
-**Status:** `// STABLE` | **Stack:** Ollama • TDD Orchestration • Subprocess Isolation
+## Education
+- M.Sc. Computer Science (Distinction), Pondicherry University (2020–2022)
+- BCA, Calcutta Institute of Engineering and Management (2016–2019)
 
-Deterministic test-driven development engine for local LLMs. Enforces schema validation and memory teardown on consumer hardware (8GB-24GB envelopes).
+## Certifications
+- C++
+- Advanced Python
+- Explore and Analyze Data
+- Create Views and Dashboards
+- Introduction to Systems and Network Mapping with Kumu
 
-<br />
+## Publications
+- Ensuring Safety and Ethics in Necrobotics Research through Comprehensive Risk Management and Public Engagement
 
-## // TECH_STACK
+## Links
+- LinkedIn: https://www.linkedin.com/in/commandantekaustav
+- Kaggle: https://www.kaggle.com/commandantekaustav
+- Email: kaustavbasu97@gmail.com
 
-**Agentic Systems:**  
-![LangGraph](https://img.shields.io/badge/LangGraph-1a1a2e?style=flat-square&logo=graphite&logoColor=00ff41)
-![LangChain](https://img.shields.io/badge/LangChain-0a0a0a?style=flat-square&logo=chainlink&logoColor=00ff41)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-
-**Data & Inference:**  
-![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=00ff41)
-![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square&logo=pinecone&logoColor=00ff41)
-
-**Security Layer:**  
-![Fernet](https://img.shields.io/badge/Fernet_Encryption-8B0000?style=flat-square&logo=letsencrypt&logoColor=white)
-![Zero Trust](https://img.shields.io/badge/Zero_Trust-ff0000?style=flat-square&logo=security&logoColor=white)
-
-<br />
-
-## // TELEMETRY
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=commandantekaustav&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=00ff41&icon_color=ff0000&text_color=ffffff&count_private=true&include_all_commits=true" alt="GitHub Stats" height="150" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=commandantekaustav&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=00ff41&text_color=00ff41" alt="Top Languages" height="150" />
-</div>
-
-<!-- Alternative Streak (more reliable than herokuapp) -->
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=commandantekaustav&theme=chartreuse-dark&hide_border=true&background=0a0a0a&stroke=00ff41&ring=ff0000&fire=00ff41&currStreakLabel=00ff41" alt="GitHub Streak" height="150" />
-</div>
-
-## // ACTIVITY_MATRIX
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=commandantekaustav&bg_color=0a0a0a&color=00ff41&line=ff0000&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="95%" />
-</div>
-
-## // UPLINKS
-
-<div align="center">
-  <a href="https://github.com/commandantekaustav/resistance-pinboard">
-    <img src="https://img.shields.io/badge/ATISA-ff0000?style=for-the-badge&logo=github&logoColor=white" alt="ATISA" />
-  </a>
-  <a href="https://www.kaggle.com/commandantekaustav">
-    <img src="https://img.shields.io/badge/KAGGLE-20BEFF?style=for-the-badge&logo=kaggle&logoColor=black" alt="Kaggle" />
-  </a>
-  <a href="mailto:kaustavbasu97@gmail.com">
-    <img src="https://img.shields.io/badge/SECURE_CHANNEL-0a0a0a?style=for-the-badge&logo=protonmail&logoColor=00ff41" alt="Email" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/render?type=rect&color=0:1a1a2e,100:0a0a0a&height=60&section=footer&text=EOF&fontSize=20&fontColor=00ff41&fontAlign=50&fontAlignY=50" width="100%" />
-</div>
+## Currently open to
+Remote Senior/Staff AI Systems Engineering roles, LLM architecture contracts, and technical consulting.
