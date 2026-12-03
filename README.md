@@ -41,15 +41,21 @@ Deterministic test-driven development engine for local LLMs. Enforces schema val
 ## // TELEMETRY
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=commandantekaustav&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=00ff41&icon_color=ff0000&text_color=ffffff&count_private=true" alt="System Stats" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=commandantekaustav&theme=chartreuse-dark&hide_border=true&background=0a0a0a&stroke=00ff41&ring=ff0000&fire=00ff41&currStreakLabel=00ff41" alt="Uptime Streak" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=commandantekaustav&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=00ff41&icon_color=ff0000&text_color=ffffff&count_private=true&include_all_commits=true" alt="GitHub Stats" height="150" />
+  
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=commandantekaustav&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0a0a0a&title_color=00ff41&text_color=00ff41" alt="Top Languages" height="150" />
 </div>
+
+<!-- Alternative Streak (more reliable than herokuapp) -->
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=commandantekaustav&theme=chartreuse-dark&hide_border=true&background=0a0a0a&stroke=00ff41&ring=ff0000&fire=00ff41&currStreakLabel=00ff41" alt="GitHub Streak" height="150" />
+</div>
+
+## // ACTIVITY_MATRIX
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=commandantekaustav&bg_color=0a0a0a&color=00ff41&line=ff0000&point=ffffff&area=true&hide_border=true" alt="Activity Matrix" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=commandantekaustav&bg_color=0a0a0a&color=00ff41&line=ff0000&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="95%" />
 </div>
-
-<br />
 
 ## // UPLINKS
 
